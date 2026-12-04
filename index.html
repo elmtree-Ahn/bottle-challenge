@@ -640,7 +640,7 @@ const end = (i, msg, say) => setTimeout(() => { finish(i - 1, '#c' + i); $('#w' 
     if (st) {
       t += dt; const weak = v => lerp(v, SMALL - 8, clamp(t / 300, 0, 1)), late = v => lerp(v, SMALL - 8, clamp((t - 2400) / 900, 0, 1));
       if (dir > 0) { b = weak(b); f = late(f); } else { f = weak(f); b = late(b); }
-      const q = clamp((t - 200) / 3200, 0, 1), far = kind === 'clean' ? (dir > 0 ? 480 : 190) : 10;
+      const q = clamp((t - 200) / 3200, 0, 1), far = kind === 'clean' ? (dir > 0 ? 480 : 100) : 10;
       bx = X0 + dir * far * (q * q * (3 - 2 * q));
       if (st === 1 && t > 3700) {
         st = 2; re.classList.add('pulse');
